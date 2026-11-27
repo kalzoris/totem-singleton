@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "totemsingleton",
+  "version": "1.0.0",
+  "name": "Totem Sound Singleton",
+  "description": "Prevents minecraft:item.totem.use from overlapping when already playing without affecting other sounds.",
+  "authors": ["Custom"],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "mixins": [
+    "totemsingleton.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.2",
+    "java": ">=25"
+  }
+}
